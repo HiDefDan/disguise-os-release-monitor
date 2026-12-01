@@ -25,7 +25,7 @@ Disguise has no notification service for OS updates. This repo fills that gap.
   that OS builds have stopped** (RX I / RX II got 26Q1 two years after RX II was discontinued),
   so legacy platforms stay fully watched. Changes to the legacy list (a product added, removed
   or re-dated) raise an issue too. The list is committed as `legacy.json`.
-- It also reads the [product compatibility](https://help.disguise.one/hardware/product-compatibility)
+- It also reads the [product compatibility](https://help.disguise.one/product-compatibility)
   page. `LATEST.md` has a **Designer compatibility by model** section: lifecycle phase, first and
   latest supported Designer, whether the model runs the latest Designer, and which Designer range
   each OS version supports, linked to the model's OS images. Changes (e.g. a model moving to End

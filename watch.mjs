@@ -11,7 +11,7 @@ import { createHash } from 'node:crypto';
 
 const PAGE = process.env.PAGE_URL || 'https://help.disguise.one/hardware/hardware-os-images';
 const LEGACY_PAGE = process.env.LEGACY_URL || 'https://www.disguise.one/en/products/legacy-products';
-const COMPAT_PAGE = process.env.COMPAT_URL || 'https://help.disguise.one/hardware/product-compatibility';
+const COMPAT_PAGE = process.env.COMPAT_URL || 'https://help.disguise.one/product-compatibility';
 const UA = { 'user-agent': 'disguise-os-release-monitor (GitHub Actions)' };
 const ISO_RE = /https:\/\/cfpkg\.disguise\.one\/pkg\/os-image\/[^"'\s)<>]+\.iso/g;
 
@@ -66,15 +66,20 @@ const parseLegacy = h => {
   return out;
 };
 
-// Product compatibility page: one table, a row per product. Columns are found by header text
-// so a reordering doesn't break it; multi-line cells (the OS column) keep their lines.
-const COMPAT_COLUMNS = { product: /^product$/i, phase: /life\s*cycle/i, designerFrom: /initial/i, designerLatest: /latest designer support/i, canLoadLatest: /can i load/i, os: /^os$/i };
+// Product compatibility page: the servers table, a row per product. Columns are found by header
+// text so a reordering or rewording doesn't break it (both the 2026 and the December 2026 headings
+// match); multi-line cells (the OS column) keep their lines. Other tables on the page are skipped.
+const COMPAT_COLUMNS = {
+  product: /^product$/i, phase: /life\s*cycle/i, designerFrom: /initial|first designer/i,
+  designerLatest: /latest (supported )?designer (support|version)/i, canLoadLatest: /can i load|runs the latest/i, os: /^os( images)?$/i,
+};
 const parseCompat = h => {
-  const table = h.match(/<table[\s\S]*?<\/table>/)?.[0] ?? '';
   const cells = row => [...row.matchAll(/<t[hd][^>]*>([\s\S]*?)<\/t[hd]>/g)].map(m => toText(m[1].replace(/<br\s*\/?>/gi, '\n')));
-  const [head, ...rows] = [...table.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)].map(m => cells(m[1]));
-  const col = Object.fromEntries(Object.entries(COMPAT_COLUMNS).map(([k, re]) => [k, (head ?? []).findIndex(c => re.test(c.join(' ')))]));
-  if (Object.values(col).includes(-1)) throw new Error('compatibility table columns not recognised, page layout may have changed');
+  const tables = [...h.matchAll(/<table[\s\S]*?<\/table>/g)].map(t => [...t[0].matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)].map(m => cells(m[1])));
+  const columns = head => Object.fromEntries(Object.entries(COMPAT_COLUMNS).map(([k, re]) => [k, (head ?? []).findIndex(c => re.test(c.join(' ')))]));
+  const [head, ...rows] = tables.find(t => !Object.values(columns(t[0])).includes(-1)) ?? [];
+  if (!head) throw new Error('compatibility table columns not recognised, page layout may have changed');
+  const col = columns(head);
   const out = {};
   for (const r of rows) {
     const v = k => r[col[k]] ?? [];
@@ -198,6 +203,9 @@ else if (legacySrc.ok) {
 // Compatibility changes, field by field, e.g. a product moving to End of Support.
 const COMPAT_LABELS = { phase: 'lifecycle', designerFrom: 'first Designer', designerLatest: 'latest Designer', canLoadLatest: 'can load latest Designer', os: 'OS / Designer' };
 const compatShow = v => Array.isArray(v) ? v.join('; ') : v;
+// "Latest version (r34.3)" moves with every Designer release; only a move away from "Latest
+// version" counts as a compatibility change for a model.
+const compatKey = (k, v) => k === 'designerLatest' ? compatShow(v).replace(/^Latest version \(r[\d.x]+\)$/i, 'Latest version') : compatShow(v);
 // One readable line per change. For a reworded line, show the new line and only the words that
 // changed, e.g. "203C.1048 - r22 to r26.5.2 (was 03C.1048)", so a one-character fix is easy to spot.
 const lineChange = (label, a, b) => {
@@ -223,7 +231,7 @@ else if (compatSrc.ok) {
   for (const [p, v] of Object.entries(compat)) {
     const o = compatSrc.known[p];
     if (!o) { compatChanges.push({ product: p, details: [`added: ${v.phase}, Designer ${v.designerFrom} to ${v.designerLatest}`] }); continue; }
-    const details = Object.keys(COMPAT_LABELS).filter(k => compatShow(o[k]) !== compatShow(v[k])).flatMap(k => fieldChanges(k, o[k], v[k]));
+    const details = Object.keys(COMPAT_LABELS).filter(k => compatKey(k, o[k]) !== compatKey(k, v[k])).flatMap(k => fieldChanges(k, o[k], v[k]));
     if (details.length) compatChanges.push({ product: p, details });
   }
   for (const p of Object.keys(compatSrc.known)) if (!(p in compat)) compatChanges.push({ product: p, details: ['removed from the compatibility table'] });

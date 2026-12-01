@@ -30,6 +30,9 @@ not releases, and are not versioned.
   public pages and isn't covered. Adds a non-affiliation note.
 
 ### Changed
+- Product compatibility moved to `help.disguise.one/product-compatibility` and was redesigned
+  (renamed columns, extra tables). The parser accepts both layouts and picks the servers table.
+  "Latest version (rNN)" no longer counts as a change on each Designer release.
 - New issues are assigned to the repo owner, so GitHub emails them even if the repo isn't watched.
 - Compatibility alerts list one change per line and, for a reworded line, show the new line with
   only the words that changed, e.g. `203C.1048 - r22 to r26.5.2 (was 03C.1048)`.
