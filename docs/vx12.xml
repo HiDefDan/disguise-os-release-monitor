@@ -4,8 +4,22 @@
 <id>https://hidefdan.github.io/disguise-os-release-monitor/vx12.xml</id>
 <link rel="self" href="https://hidefdan.github.io/disguise-os-release-monitor/vx12.xml"/>
 <link rel="alternate" href="https://hidefdan.github.io/disguise-os-release-monitor/vx12.html"/>
-<updated>2026-11-11T19:36:08Z</updated>
+<updated>2026-12-01T07:51:30Z</updated>
 <author><name>disguise-os-release-monitor (unofficial)</name></author>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/VX 1/0e2d94529799</id>
+<title>VX 1: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">latest Designer: r32.5.x (was r32.4.x)</content>
+</entry>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/VX 2/0e2d94529799</id>
+<title>VX 2: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">latest Designer: r32.5.x (was r32.4.x)</content>
+</entry>
 <entry>
 <id>tag:hidefdan.github.io,2026:compat/VX 1/2f724830a12b</id>
 <title>VX 1: compatibility update</title>

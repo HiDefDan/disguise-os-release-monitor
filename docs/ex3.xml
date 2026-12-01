@@ -4,8 +4,16 @@
 <id>https://hidefdan.github.io/disguise-os-release-monitor/ex3.xml</id>
 <link rel="self" href="https://hidefdan.github.io/disguise-os-release-monitor/ex3.xml"/>
 <link rel="alternate" href="https://hidefdan.github.io/disguise-os-release-monitor/ex3.html"/>
-<updated>2025-02-18T00:00:00Z</updated>
+<updated>2026-12-01T07:51:30Z</updated>
 <author><name>disguise-os-release-monitor (unofficial)</name></author>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/EX 3/7eec70d287a8</id>
+<title>EX 3: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">OS / Designer: 205 r24.2 to r26.5.2 (was 201F.1063)
+OS / Designer: 25Q1+ r27.2 and later (was r27)</content>
+</entry>
 <entry>
 <id>tag:hidefdan.github.io,2026:os/EX3/ex3_25Q1_1935.iso</id>
 <title>EX 3: 25Q1 released</title>

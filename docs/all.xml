@@ -4,8 +4,116 @@
 <id>https://hidefdan.github.io/disguise-os-release-monitor/all.xml</id>
 <link rel="self" href="https://hidefdan.github.io/disguise-os-release-monitor/all.xml"/>
 <link rel="alternate" href="https://hidefdan.github.io/disguise-os-release-monitor/"/>
-<updated>2026-11-11T19:36:08Z</updated>
+<updated>2026-12-01T07:51:30Z</updated>
 <author><name>disguise-os-release-monitor (unofficial)</name></author>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/2x4pro/0e2d94529799</id>
+<title>2x4pro: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">latest Designer: r32.5.x (was r32.4.x)</content>
+</entry>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/EX 2C/1a64c08a206b</id>
+<title>EX 2C: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">OS / Designer: 25Q3+ r32.0 and later (was r32.2)</content>
+</entry>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/EX 3/7eec70d287a8</id>
+<title>EX 3: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">OS / Designer: 205 r24.2 to r26.5.2 (was 201F.1063)
+OS / Designer: 25Q1+ r27.2 and later (was r27)</content>
+</entry>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/EX 3+/1a64c08a206b</id>
+<title>EX 3+: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">OS / Designer: 25Q3+ r32.0 and later (was r32.2)</content>
+</entry>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/GX 1/0e2d94529799</id>
+<title>GX 1: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">latest Designer: r32.5.x (was r32.4.x)</content>
+</entry>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/GX 2/0e2d94529799</id>
+<title>GX 2: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">latest Designer: r32.5.x (was r32.4.x)</content>
+</entry>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/GX 2C/0e2d94529799</id>
+<title>GX 2C: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">latest Designer: r32.5.x (was r32.4.x)</content>
+</entry>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/GX 3/1f5db79385a1</id>
+<title>GX 3: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">OS / Designer: 24Q2+ r28 and later (was 25Q1+)</content>
+</entry>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/VX 1/0e2d94529799</id>
+<title>VX 1: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">latest Designer: r32.5.x (was r32.4.x)</content>
+</entry>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/VX 2/0e2d94529799</id>
+<title>VX 2: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">latest Designer: r32.5.x (was r32.4.x)</content>
+</entry>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/VX 2+/0f48d1f1abff</id>
+<title>VX 2+: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">OS / Designer added: 25Q2 r28.0 and later
+OS / Designer added: 25Q3+ r32.0 and later</content>
+</entry>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/VX 3/0924a79248f0</id>
+<title>VX 3: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">OS / Designer added: 25Q3+ r32.0 and later</content>
+</entry>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/VX 4/0e2d94529799</id>
+<title>VX 4: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">latest Designer: r32.5.x (was r32.4.x)</content>
+</entry>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/VX 4+/92e486b84a70</id>
+<title>VX 4+: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">OS / Designer: 24Q2_1 r27.2 and later (was 24Q2_1+)
+OS / Designer added: 25Q3+ r32.0 and later</content>
+</entry>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/VX 4N/0e2d94529799</id>
+<title>VX 4N: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">latest Designer: r32.5.x (was r32.4.x)</content>
+</entry>
 <entry>
 <id>tag:hidefdan.github.io,2026:compat/RX III/0126a9de0ead</id>
 <title>RX III: compatibility update</title>

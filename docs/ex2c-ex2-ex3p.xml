@@ -4,8 +4,22 @@
 <id>https://hidefdan.github.io/disguise-os-release-monitor/ex2c-ex2-ex3p.xml</id>
 <link rel="self" href="https://hidefdan.github.io/disguise-os-release-monitor/ex2c-ex2-ex3p.xml"/>
 <link rel="alternate" href="https://hidefdan.github.io/disguise-os-release-monitor/ex2c-ex2-ex3p.html"/>
-<updated>2026-07-28T00:00:00Z</updated>
+<updated>2026-12-01T07:51:30Z</updated>
 <author><name>disguise-os-release-monitor (unofficial)</name></author>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/EX 2C/1a64c08a206b</id>
+<title>EX 2C: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">OS / Designer: 25Q3+ r32.0 and later (was r32.2)</content>
+</entry>
+<entry>
+<id>tag:hidefdan.github.io,2026:compat/EX 3+/1a64c08a206b</id>
+<title>EX 3+: compatibility update</title>
+<updated>2026-12-01T07:51:30Z</updated>
+<link href="https://help.disguise.one/product-compatibility"/>
+<content type="text">OS / Designer: 25Q3+ r32.0 and later (was r32.2)</content>
+</entry>
 <entry>
 <id>tag:hidefdan.github.io,2026:os/EX2C_EX2_EX3P/EX2C_EX2_EX3P_25Q3_99e31e79.iso</id>
 <title>EX 2 / EX 2C / EX 3+: 25Q3 re-released</title>

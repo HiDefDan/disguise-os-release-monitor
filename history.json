@@ -1,5 +1,125 @@
 [
  {
+  "id": "compat/2x4pro/0e2d94529799",
+  "platform": "2xgx",
+  "updated": "2026-12-01T07:51:30Z",
+  "title": "2x4pro: compatibility update",
+  "text": "latest Designer: r32.5.x (was r32.4.x)",
+  "url": "https://help.disguise.one/product-compatibility"
+ },
+ {
+  "id": "compat/EX 2C/1a64c08a206b",
+  "platform": "EX2C_EX2_EX3P",
+  "updated": "2026-12-01T07:51:30Z",
+  "title": "EX 2C: compatibility update",
+  "text": "OS / Designer: 25Q3+ r32.0 and later (was r32.2)",
+  "url": "https://help.disguise.one/product-compatibility"
+ },
+ {
+  "id": "compat/EX 3/7eec70d287a8",
+  "platform": "EX3",
+  "updated": "2026-12-01T07:51:30Z",
+  "title": "EX 3: compatibility update",
+  "text": "OS / Designer: 205 r24.2 to r26.5.2 (was 201F.1063)\nOS / Designer: 25Q1+ r27.2 and later (was r27)",
+  "url": "https://help.disguise.one/product-compatibility"
+ },
+ {
+  "id": "compat/EX 3+/1a64c08a206b",
+  "platform": "EX2C_EX2_EX3P",
+  "updated": "2026-12-01T07:51:30Z",
+  "title": "EX 3+: compatibility update",
+  "text": "OS / Designer: 25Q3+ r32.0 and later (was r32.2)",
+  "url": "https://help.disguise.one/product-compatibility"
+ },
+ {
+  "id": "compat/GX 1/0e2d94529799",
+  "platform": "2xgx",
+  "updated": "2026-12-01T07:51:30Z",
+  "title": "GX 1: compatibility update",
+  "text": "latest Designer: r32.5.x (was r32.4.x)",
+  "url": "https://help.disguise.one/product-compatibility"
+ },
+ {
+  "id": "compat/GX 2/0e2d94529799",
+  "platform": "2xgx",
+  "updated": "2026-12-01T07:51:30Z",
+  "title": "GX 2: compatibility update",
+  "text": "latest Designer: r32.5.x (was r32.4.x)",
+  "url": "https://help.disguise.one/product-compatibility"
+ },
+ {
+  "id": "compat/GX 2C/0e2d94529799",
+  "platform": "gx2c",
+  "updated": "2026-12-01T07:51:30Z",
+  "title": "GX 2C: compatibility update",
+  "text": "latest Designer: r32.5.x (was r32.4.x)",
+  "url": "https://help.disguise.one/product-compatibility"
+ },
+ {
+  "id": "compat/GX 3/1f5db79385a1",
+  "platform": "gx3",
+  "updated": "2026-12-01T07:51:30Z",
+  "title": "GX 3: compatibility update",
+  "text": "OS / Designer: 24Q2+ r28 and later (was 25Q1+)",
+  "url": "https://help.disguise.one/product-compatibility"
+ },
+ {
+  "id": "compat/VX 1/0e2d94529799",
+  "platform": "vx12",
+  "updated": "2026-12-01T07:51:30Z",
+  "title": "VX 1: compatibility update",
+  "text": "latest Designer: r32.5.x (was r32.4.x)",
+  "url": "https://help.disguise.one/product-compatibility"
+ },
+ {
+  "id": "compat/VX 2/0e2d94529799",
+  "platform": "vx12",
+  "updated": "2026-12-01T07:51:30Z",
+  "title": "VX 2: compatibility update",
+  "text": "latest Designer: r32.5.x (was r32.4.x)",
+  "url": "https://help.disguise.one/product-compatibility"
+ },
+ {
+  "id": "compat/VX 2+/0f48d1f1abff",
+  "platform": "vx2p",
+  "updated": "2026-12-01T07:51:30Z",
+  "title": "VX 2+: compatibility update",
+  "text": "OS / Designer added: 25Q2 r28.0 and later\nOS / Designer added: 25Q3+ r32.0 and later",
+  "url": "https://help.disguise.one/product-compatibility"
+ },
+ {
+  "id": "compat/VX 3/0924a79248f0",
+  "platform": "vx3",
+  "updated": "2026-12-01T07:51:30Z",
+  "title": "VX 3: compatibility update",
+  "text": "OS / Designer added: 25Q3+ r32.0 and later",
+  "url": "https://help.disguise.one/product-compatibility"
+ },
+ {
+  "id": "compat/VX 4/0e2d94529799",
+  "platform": "vx4",
+  "updated": "2026-12-01T07:51:30Z",
+  "title": "VX 4: compatibility update",
+  "text": "latest Designer: r32.5.x (was r32.4.x)",
+  "url": "https://help.disguise.one/product-compatibility"
+ },
+ {
+  "id": "compat/VX 4+/92e486b84a70",
+  "platform": "vx4p",
+  "updated": "2026-12-01T07:51:30Z",
+  "title": "VX 4+: compatibility update",
+  "text": "OS / Designer: 24Q2_1 r27.2 and later (was 24Q2_1+)\nOS / Designer added: 25Q3+ r32.0 and later",
+  "url": "https://help.disguise.one/product-compatibility"
+ },
+ {
+  "id": "compat/VX 4N/0e2d94529799",
+  "platform": null,
+  "updated": "2026-12-01T07:51:30Z",
+  "title": "VX 4N: compatibility update",
+  "text": "latest Designer: r32.5.x (was r32.4.x)",
+  "url": "https://help.disguise.one/product-compatibility"
+ },
+ {
   "id": "compat/RX III/0126a9de0ead",
   "platform": "RX3",
   "updated": "2026-11-11T19:36:08Z",
