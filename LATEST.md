@@ -36,20 +36,20 @@ Jump to: [Designer compatibility by model](#designer-compatibility-by-model) · 
 
 | Model | Lifecycle | OS images | First Designer | Latest Designer | Runs latest Designer? | OS → Designer |
 |:--|:--|:--|:--|:--|:--|:--|
-| **EX 2** | 🟡 End of Production | [EX 2 / EX 2C / EX 3+](https://help.disguise.one/hardware/hardware-os-images#ex-2--ex-2c--ex-3-os) | r28 | Latest version (r34.3) | Yes | Current OS |
-| **EX 2C** | 🟢 Current Production | [EX 2 / EX 2C / EX 3+](https://help.disguise.one/hardware/hardware-os-images#ex-2--ex-2c--ex-3-os) | r28 Or from r32.2 if HDMI 2.0 input and/or additional 12G SDI input is required | Latest version (r34.3) | Yes | 24Q2 r28.0 to r31.1.3<br>25Q3+ r32.0 and later |
-| **EX 3+** | 🟢 Current Production | [EX 2 / EX 2C / EX 3+](https://help.disguise.one/hardware/hardware-os-images#ex-2--ex-2c--ex-3-os) | r28 Or from r32.2 if HDMI 2.0 input and/or additional 12G SDI input is required | Latest version (r34.3) | Yes | 24Q2 r28.0 to r31.1.3<br>25Q3+ r32.0 and later |
-| **GX 3+** | 🟢 Current Production | [GX 3+](https://help.disguise.one/hardware/hardware-os-images#gx-3-os) | r32 | Latest version (r34.3) | Yes | 26Q1 |
-| **VX 3** | 🟢 Current Production | [VX 3](https://help.disguise.one/hardware/hardware-os-images#vx-3-os) | r27.2 | Latest version (r34.3) | Yes | 24Q1+ r27.2 and later<br>25Q3+ r32.0 and later |
-| **RX III** | 🟢 Current Production | [RX III](https://help.disguise.one/hardware/hardware-os-images#rx-iii-os) | r27.5 | Latest version (r34.3) | Yes Only if used with a Disguise media server that can load the latest Designer version | Current OS |
-| **VX 4+** | 🟢 Current Production | [VX 4+](https://help.disguise.one/hardware/hardware-os-images#vx-4-os) | r21.4 | Latest version (r34.3) | Yes | 197D.1048 r21.4 to r21.4.9<br>204A.1048 r22 to r26.5.2<br>24Q2 r27 to r27.1.3<br>24Q2_1 r27.2 and later<br>25Q3+ r32.0 and later |
-| **RX** | 🟡 End of Production | [RX I / RX II](https://help.disguise.one/hardware/hardware-os-images#rx-i--rx-ii-os) | r18 | Latest version (r34.3) | Yes Only if used with a Disguise media server that can load the latest Designer version | Current OS |
-| **RX II** | 🟡 End of Production | [RX I / RX II](https://help.disguise.one/hardware/hardware-os-images#rx-i--rx-ii-os) | r19 | Latest version (r34.3) | Yes Only if used with a Disguise media server that can load the latest Designer version | Current OS |
-| **GX 3** | 🟡 End of Production | [GX 3](https://help.disguise.one/hardware/hardware-os-images#gx-3-os-1) | r22 | Latest version (r34.3) | Yes | 201F.1063 r22 to r26.5.2<br>24Q1 r27 to r27.10.3<br>24Q2+ r28 and later |
-| **VX 2+** | 🟢 Current Production | [VX 2+](https://help.disguise.one/hardware/hardware-os-images#vx-2-os) | r26.4 | Latest version (r34.3) | Yes | 23Q4 r26.4 to r27.1.3<br>24Q1+ r27.2 and later<br>25Q2 r28.0 and later<br>25Q3+ r32.0 and later |
+| **EX 2** | 🟡 End of Production | [EX 2 / EX 2C / EX 3+](https://help.disguise.one/hardware/hardware-os-images#ex-2--ex-2c--ex-3-os) | r28 | Latest version (r34.3.1) | Yes | Current OS |
+| **EX 2C** | 🟢 Current Production | [EX 2 / EX 2C / EX 3+](https://help.disguise.one/hardware/hardware-os-images#ex-2--ex-2c--ex-3-os) | r28 Or from r32.2 if HDMI 2.0 input and/or additional 12G SDI input is required | Latest version (r34.3.1) | Yes | 24Q2 r28.0 to r31.1.3<br>25Q3+ r32.0 and later |
+| **EX 3+** | 🟢 Current Production | [EX 2 / EX 2C / EX 3+](https://help.disguise.one/hardware/hardware-os-images#ex-2--ex-2c--ex-3-os) | r28 Or from r32.2 if HDMI 2.0 input and/or additional 12G SDI input is required | Latest version (r34.3.1) | Yes | 24Q2 r28.0 to r31.1.3<br>25Q3+ r32.0 and later |
+| **GX 3+** | 🟢 Current Production | [GX 3+](https://help.disguise.one/hardware/hardware-os-images#gx-3-os) | r32 | Latest version (r34.3.1) | Yes | 26Q1 |
+| **VX 3** | 🟢 Current Production | [VX 3](https://help.disguise.one/hardware/hardware-os-images#vx-3-os) | r27.2 | Latest version (r34.3.1) | Yes | 24Q1+ r27.2 and later<br>25Q3+ r32.0 and later |
+| **RX III** | 🟢 Current Production | [RX III](https://help.disguise.one/hardware/hardware-os-images#rx-iii-os) | r27.5 | Latest version (r34.3.1) | Yes Only if used with a Disguise media server that can load the latest Designer version | Current OS |
+| **VX 4+** | 🟢 Current Production | [VX 4+](https://help.disguise.one/hardware/hardware-os-images#vx-4-os) | r21.4 | Latest version (r34.3.1) | Yes | 197D.1048 r21.4 to r21.4.9<br>204A.1048 r22 to r26.5.2<br>24Q2 r27 to r27.1.3<br>24Q2_1 r27.2 and later<br>25Q3+ r32.0 and later |
+| **RX** | 🟡 End of Production | [RX I / RX II](https://help.disguise.one/hardware/hardware-os-images#rx-i--rx-ii-os) | r18 | Latest version (r34.3.1) | Yes Only if used with a Disguise media server that can load the latest Designer version | Current OS |
+| **RX II** | 🟡 End of Production | [RX I / RX II](https://help.disguise.one/hardware/hardware-os-images#rx-i--rx-ii-os) | r19 | Latest version (r34.3.1) | Yes Only if used with a Disguise media server that can load the latest Designer version | Current OS |
+| **GX 3** | 🟡 End of Production | [GX 3](https://help.disguise.one/hardware/hardware-os-images#gx-3-os-1) | r22 | Latest version (r34.3.1) | Yes | 201F.1063 r22 to r26.5.2<br>24Q1 r27 to r27.10.3<br>24Q2+ r28 and later |
+| **VX 2+** | 🟢 Current Production | [VX 2+](https://help.disguise.one/hardware/hardware-os-images#vx-2-os) | r26.4 | Latest version (r34.3.1) | Yes | 23Q4 r26.4 to r27.1.3<br>24Q1+ r27.2 and later<br>25Q2 r28.0 and later<br>25Q3+ r32.0 and later |
 | **VX 1** | 🟠 End of Support | [VX 1 / VX 2](https://help.disguise.one/hardware/hardware-os-images#vx-1--vx-2-os) | r17.4 Or from r20.1 if a Matrox capture card is installed | r32.5.x | No | 187C.1048 up to r21.4.9<br>203C.1048 r22 to r26.5.2<br>24Q1 r27 to r27.1.3<br>24Q2+ r27.2 and later |
 | **VX 2** | 🟠 End of Support | [VX 1 / VX 2](https://help.disguise.one/hardware/hardware-os-images#vx-1--vx-2-os) | r17.4 Or from r20.1 if a Matrox capture card is installed | r32.5.x | No | 187C.1048 up to r21.4.9<br>203C.1048 r22 to r26.5.2<br>24Q1 r27 to r27.1.3<br>24Q2+ r27.2 and later |
-| **EX 3** | 🟡 End of Production | [EX 3](https://help.disguise.one/hardware/hardware-os-images#ex-3-os) | r24.2 | Latest version (r34.3) | Yes | 205 r24.2 to r26.5.2<br>25Q1+ r27.2 and later |
+| **EX 3** | 🟡 End of Production | [EX 3](https://help.disguise.one/hardware/hardware-os-images#ex-3-os) | r24.2 | Latest version (r34.3.1) | Yes | 205 r24.2 to r26.5.2<br>25Q1+ r27.2 and later |
 | **GX 2C** | 🟠 End of Support | [GX 2C](https://help.disguise.one/hardware/hardware-os-images#gx-2c-os) | r15.3.1 | r32.5.x | No | 199B.947 up to r27.1.3<br>24Q1+ r27.2 and later |
 | **VX 4** | 🟠 End of Support | [VX 4](https://help.disguise.one/hardware/hardware-os-images#vx-4-os-1) | r15.2 Or from r20.1 if a Matrox capture card is installed | r32.5.x | No | 194H.1048 up to r21.4.9<br>202B.1048 r22 to r26.5.2<br>24Q1 r27 to r27.1.3<br>24Q1_1+ r27.2 and later |
 | **Solo** | 🔴 End of Life | [Solo](https://help.disguise.one/hardware/hardware-os-images#solo-os) | r14.4.7 | r29.3 | No | Current OS |
@@ -60,7 +60,7 @@ Jump to: [Designer compatibility by model](#designer-compatibility-by-model) · 
 | **2x4pro** | 🟠 End of Support | [GX 1 / GX 2 / 2x4pro](https://help.disguise.one/hardware/hardware-os-images#gx-1--gx-2--2x4pro-os) | r14.2 | r32.5.x | No | Current OS |
 | **2x2plus** | 🔴 End of Life | [2x2plus](https://help.disguise.one/hardware/hardware-os-images#2x2plus-os) | r12 | r18.1.15 | No | Current OS |
 | **VX 4N** | 🟠 End of Support | — | r24.1.1 | r32.5.x | No | Current OS |
-| **OmniCal Wired Kit** | 🟢 Current Production | — | r15 | Latest version (r34.3) | Yes | Not applicable |
+| **OmniCal Wired Kit** | 🟢 Current Production | — | r15 | Latest version (r34.3.1) | Yes | Not applicable |
 | **OmniCal Wireless Kit (iOS)** | 🔴 End of Life | — | r15 | r19 | No | Not applicable |
 
 🟢 Current Production · 🟡 End of Production · 🟠 End of Support · 🔴 End of Life
