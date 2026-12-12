@@ -83,7 +83,8 @@
   "designerLatest": "Latest version (r34.4)",
   "canLoadLatest": "Yes",
   "os": [
-   "26Q1"
+   "26Q1 r32.0 and later",
+   "26Q4+ r34.2.3 and later"
   ]
  },
  "VX 1": {

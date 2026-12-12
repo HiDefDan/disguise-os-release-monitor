@@ -1,6 +1,6 @@
 # Latest Disguise OS images
 
-[![watcher](https://github.com/HiDefDan/disguise-os-release-monitor/actions/workflows/watch.yml/badge.svg)](https://github.com/HiDefDan/disguise-os-release-monitor/actions/workflows/watch.yml) &nbsp; **16 platforms** · **37 images** · source: [help.disguise.one](https://help.disguise.one/hardware/hardware-os-images)
+[![watcher](https://github.com/HiDefDan/disguise-os-release-monitor/actions/workflows/watch.yml/badge.svg)](https://github.com/HiDefDan/disguise-os-release-monitor/actions/workflows/watch.yml) &nbsp; **16 platforms** · **38 images** · source: [help.disguise.one](https://help.disguise.one/hardware/hardware-os-images)
 
 > [!NOTE]
 > Generated automatically from the Disguise hardware OS images page and checked every 6 hours.
@@ -12,8 +12,8 @@ Jump to: [Designer compatibility by model](#designer-compatibility-by-model) · 
 
 | Platform | Version | Released | Windows | Designer | Download |
 |:--|:--|:--|:--|:--|:--|
+| **[GX 3+](https://help.disguise.one/hardware/hardware-os-images#gx-3-os)** | `26Q4` | 11/Dec/2026 | Win 11 GAC 25H2 | r34.2.3 and above | [⬇️ `GX3P_26Q4_41073428.iso`](https://cfpkg.disguise.one/pkg/os-image/GX3P/26Q4/GX3P_26Q4_41073428.iso) |
 | **[EX 2 / EX 2C / EX 3+](https://help.disguise.one/hardware/hardware-os-images#ex-2--ex-2c--ex-3-os)** | `25Q3` | 🔁 28/Jul/2026<br><sub>to enable support for newer variants of the Deltacast capture card</sub> | Win 11 GAC 23H2 | r32.0 and above | [⬇️ `EX2C_EX2_EX3P_25Q3_99e31e79.iso`](https://cfpkg.disguise.one/pkg/os-image/EX2C_EX2_EX3P/25Q3/EX2C_EX2_EX3P_25Q3_99e31e79.iso) |
-| **[GX 3+](https://help.disguise.one/hardware/hardware-os-images#gx-3-os)** | `26Q1` | 🔁 28/Jul/2026<br><sub>to enable support for newer variants of the Deltacast capture card</sub> | Win 11 GAC 23H2 | r32.0 and above | [⬇️ `GX3P_26Q1_e1158ced.iso`](https://cfpkg.disguise.one/pkg/os-image/GX3P/26Q1/GX3P_26Q1_e1158ced.iso) |
 | **[VX 3](https://help.disguise.one/hardware/hardware-os-images#vx-3-os)** | `25Q3` | 🔁 28/Jul/2026<br><sub>to support a new variant of the Deltacast capture card</sub> | Win 11 GAC 23H2 | r32.0 and above | [⬇️ `vx3_25Q3_5efe9a0b.iso`](https://cfpkg.disguise.one/pkg/os-image/vx3/25Q3/vx3_25Q3_5efe9a0b.iso) |
 | **[RX III](https://help.disguise.one/hardware/hardware-os-images#rx-iii-os)** | `26Q1` | 24/Jun/2026 | Win 11 GAC 23H2 | r32.0 and above | [⬇️ `RX3_26Q1_79dc6ea0.iso`](https://cfpkg.disguise.one/pkg/os-image/RX3/26Q1/RX3_26Q1_79dc6ea0.iso) |
 | **[VX 4+](https://help.disguise.one/hardware/hardware-os-images#vx-4-os)** | `25Q4` | 🔁 19/Jun/2026<br><sub>to resolve an occasional issue with Windows Activation</sub> | Win 11 GAC 23H2 | r32.0 and above | [⬇️ `vx4p_25Q4_481bc46b.iso`](https://cfpkg.disguise.one/pkg/os-image/vx4p/25Q4/vx4p_25Q4_481bc46b.iso) |
@@ -36,10 +36,10 @@ Jump to: [Designer compatibility by model](#designer-compatibility-by-model) · 
 
 | Model | Lifecycle | OS images | First Designer | Latest Designer | Runs latest Designer? | OS → Designer |
 |:--|:--|:--|:--|:--|:--|:--|
+| **GX 3+** | 🟢 Current Production | [GX 3+](https://help.disguise.one/hardware/hardware-os-images#gx-3-os) | r32 | Latest version (r34.4) | Yes | 26Q1 r32.0 and later<br>26Q4+ r34.2.3 and later |
 | **EX 2** | 🟡 End of Production | [EX 2 / EX 2C / EX 3+](https://help.disguise.one/hardware/hardware-os-images#ex-2--ex-2c--ex-3-os) | r28 | Latest version (r34.4) | Yes | Current OS |
 | **EX 2C** | 🟢 Current Production | [EX 2 / EX 2C / EX 3+](https://help.disguise.one/hardware/hardware-os-images#ex-2--ex-2c--ex-3-os) | r28 Or from r32.2 if HDMI 2.0 input and/or additional 12G SDI input is required | Latest version (r34.4) | Yes | 24Q2 r28.0 to r31.1.3<br>25Q3+ r32.0 and later |
 | **EX 3+** | 🟢 Current Production | [EX 2 / EX 2C / EX 3+](https://help.disguise.one/hardware/hardware-os-images#ex-2--ex-2c--ex-3-os) | r28 Or from r32.2 if HDMI 2.0 input and/or additional 12G SDI input is required | Latest version (r34.4) | Yes | 24Q2 r28.0 to r31.1.3<br>25Q3+ r32.0 and later |
-| **GX 3+** | 🟢 Current Production | [GX 3+](https://help.disguise.one/hardware/hardware-os-images#gx-3-os) | r32 | Latest version (r34.4) | Yes | 26Q1 |
 | **VX 3** | 🟢 Current Production | [VX 3](https://help.disguise.one/hardware/hardware-os-images#vx-3-os) | r27.2 | Latest version (r34.4) | Yes | 24Q1+ r27.2 and later<br>25Q3+ r32.0 and later |
 | **RX III** | 🟢 Current Production | [RX III](https://help.disguise.one/hardware/hardware-os-images#rx-iii-os) | r27.5 | Latest version (r34.4) | Yes Only if used with a Disguise media server that can load the latest Designer version | Current OS |
 | **VX 4+** | 🟢 Current Production | [VX 4+](https://help.disguise.one/hardware/hardware-os-images#vx-4-os) | r21.4 | Latest version (r34.4) | Yes | 197D.1048 r21.4 to r21.4.9<br>204A.1048 r22 to r26.5.2<br>24Q2 r27 to r27.1.3<br>24Q2_1 r27.2 and later<br>25Q3+ r32.0 and later |
@@ -98,7 +98,7 @@ Source: [disguise.one legacy products](https://www.disguise.one/en/products/lega
 ## All images
 
 <details>
-<summary><b>All 37 listed images</b></summary>
+<summary><b>All 38 listed images</b></summary>
 
 | Platform | Version | File | Released |
 |:--|:--|:--|:--|
@@ -115,7 +115,8 @@ Source: [disguise.one legacy products](https://www.disguise.one/en/products/lega
 | GX 3 | `25Q1` | [`gx3_25Q1_1b335968.iso`](https://cfpkg.disguise.one/pkg/os-image/gx3/25Q1/gx3_25Q1_1b335968.iso) | 🔁 28/Sep/2026 |
 | GX 3 | `24Q2` | [`gx3_24Q2_5e8560ee.iso`](https://cfpkg.disguise.one/pkg/os-image/gx3/24Q2/gx3_24Q2_5e8560ee.iso) | 🔁 15/May/2025 |
 | GX 3 | `201` | [`gx3W10_d201F_p1346.iso`](https://cfpkg.disguise.one/pkg/os-image/gx3/201/gx3W10_d201F_p1346.iso) | 31/Jan/2024 |
-| GX 3+ ⭐ | `26Q1` | [`GX3P_26Q1_e1158ced.iso`](https://cfpkg.disguise.one/pkg/os-image/GX3P/26Q1/GX3P_26Q1_e1158ced.iso) | 🔁 28/Jul/2026 |
+| GX 3+ ⭐ | `26Q4` | [`GX3P_26Q4_41073428.iso`](https://cfpkg.disguise.one/pkg/os-image/GX3P/26Q4/GX3P_26Q4_41073428.iso) | 11/Dec/2026 |
+| GX 3+ | `26Q1` | [`GX3P_26Q1_e1158ced.iso`](https://cfpkg.disguise.one/pkg/os-image/GX3P/26Q1/GX3P_26Q1_e1158ced.iso) | 🔁 28/Jul/2026 |
 | RX I / RX II ⭐ | `26Q1` | [`rx_26Q1_cd6d5082.iso`](https://cfpkg.disguise.one/pkg/os-image/rx/26Q1/rx_26Q1_cd6d5082.iso) | 05/Jun/2026 |
 | RX I / RX II | `25Q1` | [`rx_25Q1_1935.iso`](https://cfpkg.disguise.one/pkg/os-image/rx/25Q1/rx_25Q1_1935.iso) | 18/Feb/2025 |
 | RX I / RX II | `23Q3` | [`rxW10_23Q3_1349.iso`](https://cfpkg.disguise.one/pkg/os-image/rx/23Q3/rxW10_23Q3_1349.iso) | 11/Oct/2023 |
