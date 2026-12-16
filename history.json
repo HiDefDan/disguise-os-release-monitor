@@ -1,5 +1,13 @@
 [
  {
+  "id": "compat/GX 3+/4b88b9b30b10",
+  "platform": "GX3P",
+  "updated": "2026-12-16T21:04:04Z",
+  "title": "GX 3+: compatibility update",
+  "text": "OS / Designer: 26Q1 (was 26Q1 r32.0 and later)\nOS / Designer removed: 26Q4+ r34.2.3 and later",
+  "url": "https://help.disguise.one/product-compatibility"
+ },
+ {
   "id": "compat/GX 3+/94d831592ef9",
   "platform": "GX3P",
   "updated": "2026-12-12T09:35:00Z",
